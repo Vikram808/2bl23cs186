@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extended Student Profile Form</title>
+</head>
+<body>
+    <h2>Extended Student Profile Form</h2>
+
+    <!-- Extended form that also posts to I5 using POST -->
+    <form action="I5" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="rollNumber">Roll Number:</label><br>
+        <input type="text" id="rollNumber" name="rollNumber"><br><br>
+
+        <label for="branch">Branch:</label><br>
+        <input type="text" id="branch" name="branch"><br><br>
+
+        <label for="semester">Semester:</label><br>
+        <input type="text" id="semester" name="semester"><br><br>
+
+        <!-- Extra, optional fields just for extended view -->
+        <label for="email">Email (optional):</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="phone">Phone (optional):</label><br>
+        <input type="tel" id="phone" name="phone"><br><br>
+
+        <button type="submit">Submit Extended Profile</button>
+    </form>
+</body>
+</html>
+
